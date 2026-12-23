@@ -3,7 +3,7 @@
 Goal: an upper-bound colouring better than the records for δ_k (problem 1186), k = 4, 5 or 6 first.
 
 ## Prior work found before computing
-GitHub (all repositories named erdos-1186 and similar), Zenodo, arXiv, web: lower bounds for δ_3 and δ_4 (several certificates, Nov–Dec 2026); δ_3 = 117/2192 claimed (Toledo) and formalised; upper bounds by periodic colourings: Lu–Peng (k = 4: proportion 1/12), Butler–Graham–Lu (Table 2), Parczyk–Pokutta–Spiegel–Szabó (k = 5: 1/48, k = 6: 1/228), Ivaj1 (k = 5, 6, 8, 9 by zipped colourings, 22 Dec 2026), pandakingpunc (independent rediscovery, negative search for k = 7). Nobody had k = 11 or 12.
+GitHub (all repositories named erdos-1186 and similar), Zenodo, arXiv, web: lower bounds for δ_3 and δ_4 (several certificates, Nov–Dec 2026); δ_3 = 117/2192 claimed (Toledo) and formalised; upper bounds by periodic colourings: Lu–Peng (k = 4: proportion 1/12), Butler–Graham–Lu (Table 2), Parczyk–Pokutta–Spiegel–Szabó (k = 5: 1/48, k = 6: 1/228), Ivaj1 (k = 5, 6, 8, 9 by zipped colourings, 22 Dec 2026), pandakingpunc (independent rediscovery, negative search for k = 7). We concluded nobody had k = 11 or 12. **That was wrong:** DanoTom/erdosexploration1 (21 Dec 2026, also submitted to erdosproblemaday.com on 21 Dec) has the same four bounds for k = 8, 9, 11, 12 by the same method. We missed it because the repository name does not contain "1186". Found on 23 Dec 2026 at 00:08 UTC, before submitting anything.
 
 ## What did not work (k = 4, 5)
 - Block-periodic colourings: [n] cut into L = 12 or 24 equal blocks, each coloured periodically mod b, exact count of monochromatic APs by cell areas, simulated annealing. k = 4, b ≤ 28 and b = 121: best proportion 1/11.96, worse than 1/12.
